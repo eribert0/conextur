@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#123f45">
+    <title>CONEXTUR</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <script src="js/map-config.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/destination-map.js" defer></script>
+    <script src="js/community.js" defer></script>
+    <script src="js/signup.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="index.html" aria-label="CONEXTUR — início">
+          <img class="brand__logo" src="assets/logo.png" alt="">
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path class="nav-toggle__line nav-toggle__line--top" d="M4 6h16"></path>
+            <path class="nav-toggle__line nav-toggle__line--middle" d="M4 12h16"></path>
+            <path class="nav-toggle__line nav-toggle__line--bottom" d="M4 18h16"></path>
+          </svg>
+        </button>
+
+        <nav class="site-nav" id="main-navigation" aria-label="Navegação principal">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="#como-explorar">Como explorar</a></li>
+            <li><a class="site-nav__link" href="#destinos">Destinos</a></li>
+            <li><a class="site-nav__link" href="#para-quem-e">Para quem é</a></li>
+            <li><a class="site-nav__link" href="#comunidade">Comunidade</a></li>
+            <li><a class="site-nav__link" href="#para-quem-e">Nossa essência</a></li>
+          </ul>
+          <a class="button button--primary site-nav__cta" href="#divulgue-seu-trabalho">
+            Divulgue seu trabalho
+          </a>
+        </nav>
+
+        <a class="button button--primary site-header__cta" href="#divulgue-seu-trabalho">
+          Divulgue seu trabalho
+        </a>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero__backdrop" aria-hidden="true"></div>
+        <div class="container hero__content">
+          <p class="section-eyebrow hero__eyebrow">01 <span>/</span> Litoral Sul do RN</p>
+          <p class="hero__image-note">
+            <span class="hero__image-note-dot" aria-hidden="true"></span>
+            Costa do Litoral Sul
+          </p>
+          <h1 class="hero__title" id="hero-title">Explore.<br>Descubra.<br><span>Viva o RN.</span></h1>
+          <p class="hero__description">
+            Conecte-se aos lugares, histórias e pessoas que fazem do Litoral Sul do Rio Grande do Norte um destino único.
+          </p>
+          <a class="button button--primary hero__cta" href="#como-explorar">
+            Conheça os destinos
+            <svg viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+            </svg>
+          </a>
+        </div>
+        <div class="hero__bottom">
+          <div class="container hero__bottom-inner">
+            <p class="hero__location">Rio Grande do Norte <span>/</span> Brasil</p>
+            <p class="hero__motto">Cultura, natureza e turismo</p>
+            <p class="hero__keywords">Costa <span>•</span> Cultura <span>•</span> Comunidade</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="explore section-space" id="como-explorar" aria-labelledby="explore-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-eyebrow"><span class="section-eyebrow__number">02</span> / Como explorar</p>
+            <h2 class="section-heading__title" id="explore-title">Seu próximo caminho<br class="desktop-break"> começa aqui.</h2>
+          </div>
+          <ol class="explore__steps grid grid--3">
+            <li class="explore-card">
+              <span class="explore-card__number">01 <span>/</span></span>
+              <div>
+                <h3 class="explore-card__title">Escolha seu interesse</h3>
+                <p class="explore-card__description">
+                  Cultura, gastronomia, natureza ou artesanato: comece pelo que desperta a sua curiosidade.
+                </p>
+              </div>
+              <span class="explore-card__accent" aria-hidden="true"></span>
+            </li>
+            <li class="explore-card">
+              <span class="explore-card__number">02 <span>/</span></span>
+              <div>
+                <h3 class="explore-card__title">Veja o que fica por perto</h3>
+                <p class="explore-card__description">
+                  Use o mapa do Litoral Sul para situar municípios e imaginar seu próprio percurso.
+                </p>
+              </div>
+              <span class="explore-card__accent" aria-hidden="true"></span>
+            </li>
+            <li class="explore-card">
+              <span class="explore-card__number">03 <span>/</span></span>
+              <div>
+                <h3 class="explore-card__title">Conheça quem faz o lugar</h3>
+                <p class="explore-card__description">
+                  Descubra histórias, saberes e trabalhos de quem vive e cria na região.
+                </p>
+              </div>
+              <span class="explore-card__accent" aria-hidden="true"></span>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="destination section-space" id="destinos" aria-labelledby="destination-title">
+        <div class="container destination__layout">
+          <div class="destination__editorial">
+            <div class="section-heading destination__heading">
+              <p class="section-eyebrow">
+                <span class="section-eyebrow__number">03</span> / Destino em destaque
+              </p>
+              <h2 class="section-heading__title destination__title" id="destination-title">
+                Uma costa inteira para descobrir.
+              </h2>
+              <p class="destination__intro">
+                Entre o verde da Mata Atlântica e o azul do mar, o Litoral Sul do Rio Grande do Norte reúne municípios, paisagens e comunidades que convidam a explorar cada caminho no seu ritmo.
+              </p>
+            </div>
+
+            <div class="destination__municipalities">
+              <h3 class="destination__subheading">No mapa</h3>
+              <ul class="municipality-list" aria-label="Municípios do Litoral Sul do RN">
+                <li>
+                  <button class="municipality-list__button" type="button" data-municipality="ares" aria-pressed="false" aria-controls="municipality-map municipality-info">
+                    <span class="municipality-list__number">01</span>
+                    <span class="municipality-list__name">Arez</span>
+                    <span class="municipality-list__arrow" aria-hidden="true">↗</span>
+                  </button>
+                </li>
+                <li>
+                  <button class="municipality-list__button" type="button" data-municipality="goianinha" aria-pressed="false" aria-controls="municipality-map municipality-info">
+                    <span class="municipality-list__number">02</span>
+                    <span class="municipality-list__name">Goianinha</span>
+                    <span class="municipality-list__arrow" aria-hidden="true">↗</span>
+                  </button>
+                </li>
+                <li>
+                  <button class="municipality-list__button" type="button" data-municipality="tibau-do-sul" aria-pressed="false" aria-controls="municipality-map municipality-info">
+                    <span class="municipality-list__number">03</span>
+                    <span class="municipality-list__name">Tibau do Sul (Praia de Pipa)</span>
+                    <span class="municipality-list__arrow" aria-hidden="true">↗</span>
+                  </button>
+                </li>
+                <li>
+                  <button class="municipality-list__button" type="button" data-municipality="canguaretama" aria-pressed="false" aria-controls="municipality-map municipality-info">
+                    <span class="municipality-list__number">04</span>
+                    <span class="municipality-list__name">Canguaretama</span>
+                    <span class="municipality-list__arrow" aria-hidden="true">↗</span>
+                  </button>
+                </li>
+                <li>
+                  <button class="municipality-list__button" type="button" data-municipality="baia-formosa" aria-pressed="false" aria-controls="municipality-map municipality-info">
+                    <span class="municipality-list__number">05</span>
+                    <span class="municipality-list__name">Baía Formosa</span>
+                    <span class="municipality-list__arrow" aria-hidden="true">↗</span>
+                  </button>
+                </li>
+              </ul>
+            </div>
+
+            <aside class="xodo-tip" aria-labelledby="xodo-tip-title">
+              <div class="xodo-tip__icon" aria-hidden="true">
+                <img class="xodo-tip__mascot" src="assets/mascote-referencia.png" alt="">
+              </div>
+              <div>
+                <p class="xodo-tip__eyebrow">Uma dica de quem conhece</p>
+                <h3 class="xodo-tip__title" id="xodo-tip-title">Dica do Xodó</h3>
+                <p class="xodo-tip__copy">
+                  Explore os lugares, conheça as pessoas e valorize a cultura local.
+                </p>
+              </div>
+            </aside>
+          </div>
+
+          <div class="destination__map-column">
+            <p class="destination-map__status" id="map-status" role="status" aria-live="polite" data-state="loading">
+              Preparando o mapa interativo…
+            </p>
+            <div
+              class="municipality-map"
+              id="municipality-map"
+              role="region"
+              aria-label="Mapa interativo dos municípios do Litoral Sul do Rio Grande do Norte"
+              aria-describedby="map-status map-attribution"
+            ></div>
+            <p class="destination-map__attribution" id="map-attribution"></p>
+            <aside class="municipality-info" id="municipality-info" aria-live="polite" aria-atomic="true">
+              <p class="municipality-info__eyebrow">Explore o território</p>
+              <h3 class="municipality-info__title">Escolha um município</h3>
+              <p class="municipality-info__description">
+                Selecione um nome na lista ou um marcador no mapa para conhecer um pouco mais.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="audience section-space" id="para-quem-e" aria-labelledby="audience-title">
+        <div class="container">
+          <div class="section-heading section-heading--light">
+            <p class="section-eyebrow"><span class="section-eyebrow__number">04</span> / Para quem é a CONEXTUR</p>
+            <h2 class="section-heading__title" id="audience-title">O turismo conecta<br class="desktop-break"> todo mundo.</h2>
+          </div>
+          <ul class="audience__cards grid grid--3">
+            <li class="audience-card">
+              <span class="audience-card__index">01</span>
+              <div>
+                <h3 class="audience-card__title">Viajantes</h3>
+                <p class="audience-card__description">Para quem quer explorar</p>
+              </div>
+              <svg class="audience-card__icon" viewBox="0 0 48 48" aria-hidden="true">
+                <circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
+                <path d="M7 24h34M24 4c5 5.5 7.5 12.2 7.5 20S29 38.5 24 44M24 4c-5 5.5-7.5 12.2-7.5 20S19 38.5 24 44" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+              </svg>
+            </li>
+            <li class="audience-card">
+              <span class="audience-card__index">02</span>
+              <div>
+                <h3 class="audience-card__title">Comunidade</h3>
+                <p class="audience-card__description">Para quem faz acontecer</p>
+              </div>
+              <svg class="audience-card__icon" viewBox="0 0 48 48" aria-hidden="true">
+                <circle cx="18" cy="17" r="6" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
+                <circle cx="33" cy="19" r="5" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
+                <path d="M5 41c0-8 5-13 13-13s13 5 13 13M29 30c7-2 14 2 14 11" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path>
+              </svg>
+            </li>
+            <li class="audience-card">
+              <span class="audience-card__index">03</span>
+              <div>
+                <h3 class="audience-card__title">Território</h3>
+                <p class="audience-card__description">Para quem valoriza a região</p>
+              </div>
+              <svg class="audience-card__icon" viewBox="0 0 48 48" aria-hidden="true">
+                <path d="M24 43S8 28 8 18a16 16 0 1 1 32 0c0 10-16 25-16 25Z" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+                <circle cx="24" cy="18" r="5" fill="none" stroke="currentColor" stroke-width="1.5"></circle>
+              </svg>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="community section-space" id="comunidade" aria-labelledby="community-title">
+        <div class="container">
+          <div class="community__heading">
+            <p class="section-eyebrow">
+              <span class="section-eyebrow__number">05</span> / COMUNIDADE <span>•</span> QUEM FAZ ACONTECER
+            </p>
+            <h2 class="section-heading__title community__title" id="community-title">
+              Conheça quem faz a cultura acontecer.
+            </h2>
+            <p class="community__intro">
+              Artesãos, artistas e talentos locais que dão identidade ao Litoral Sul.
+            </p>
+          </div>
+
+          <div class="community__toolbar">
+            <p class="community__count" id="community-count" aria-live="polite">10 perfis</p>
+            <div class="community__filters" id="community-filters" role="group" aria-label="Filtrar perfis por município">
+              <button class="community-filter is-active" type="button" data-community-filter="all" aria-pressed="true">Todos</button>
+              <button class="community-filter" type="button" data-community-filter="canguaretama" aria-pressed="false">Canguaretama</button>
+              <button class="community-filter" type="button" data-community-filter="goianinha" aria-pressed="false">Goianinha</button>
+              <button class="community-filter" type="button" data-community-filter="pipa" aria-pressed="false">Tibau do Sul / Pipa</button>
+            </div>
+          </div>
+
+          <div class="community-grid" id="community-grid" aria-label="Artesãos e profissionais locais" aria-busy="true"></div>
+          <p class="community-empty" id="community-empty" hidden>Nenhum perfil encontrado neste município.</p>
+        </div>
+      </section>
+
+      <dialog class="community-dialog" id="community-dialog" aria-labelledby="community-dialog-title">
+        <div class="community-dialog__header">
+          <div>
+            <p class="community-dialog__category" id="community-dialog-category"></p>
+            <h2 class="community-dialog__title" id="community-dialog-title"></h2>
+            <p class="community-dialog__name" id="community-dialog-name"></p>
+          </div>
+          <button class="community-dialog__close" type="button" aria-label="Fechar perfil">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+            </svg>
+          </button>
+        </div>
+        <div class="community-dialog__body">
+          <figure class="community-dialog__photo" id="community-dialog-photo">
+            <span class="community-dialog__photo-placeholder" aria-hidden="true"></span>
+          </figure>
+          <div class="community-dialog__details">
+            <p class="community-dialog__municipality" id="community-dialog-municipality"></p>
+            <h3>Especialidades</h3>
+            <ul class="community-dialog__specialties" id="community-dialog-specialties"></ul>
+            <h3>História</h3>
+            <p class="community-dialog__bio" id="community-dialog-bio"></p>
+            <h3>Onde encontrar</h3>
+            <p class="community-dialog__location" id="community-dialog-location"></p>
+            <h3>Contato</h3>
+            <div class="community-dialog__contacts" id="community-dialog-contacts"></div>
+          </div>
+        </div>
+      </dialog>
+
+      <section class="local-makers section-space" id="feito-por-quem-e-daqui" aria-labelledby="local-makers-title">
+        <div class="container">
+          <div class="local-makers__intro">
+            <p class="section-eyebrow"><span class="section-eyebrow__number">06</span> / Feito por quem é daqui</p>
+            <h2 class="section-heading__title local-makers__title" id="local-makers-title">
+              Seu talento merece ser descoberto.
+            </h2>
+            <p class="local-makers__description">
+              Você cria, recebe, cozinha, guia ou transforma a cultura local? Apresente seu trabalho e ajude mais pessoas a descobrir tudo o que faz o Litoral Sul ser especial.
+            </p>
+            <a class="button button--primary local-makers__cta" href="#divulgue-seu-trabalho">
+              Divulgue seu trabalho
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 10h11m-4-4 4 4-4 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+              </svg>
+            </a>
+          </div>
+
+          <ol class="maker-steps grid grid--3">
+            <li class="maker-step">
+              <span class="maker-step__number">01</span>
+              <h3 class="maker-step__title">Crie seu cadastro</h3>
+              <p class="maker-step__description">Conte quem você é e como entrar em contato.</p>
+            </li>
+            <li class="maker-step">
+              <span class="maker-step__number">02</span>
+              <h3 class="maker-step__title">Apresente seu trabalho</h3>
+              <p class="maker-step__description">Mostre o que você faz e onde atua.</p>
+            </li>
+            <li class="maker-step">
+              <span class="maker-step__number">03</span>
+              <h3 class="maker-step__title">Aproxime novas pessoas</h3>
+              <p class="maker-step__description">Compartilhe sua história com quem quer descobrir a região.</p>
+            </li>
+          </ol>
+
+          <aside class="maker-band" aria-labelledby="maker-band-title">
+            <h3 class="maker-band__title" id="maker-band-title">Para todos os jeitos de fazer turismo.</h3>
+            <p class="maker-band__copy">
+              Artesanato <span>•</span> Gastronomia <span>•</span> Cultura <span>•</span> Hospedagem <span>•</span>
+              Roteiros <span>•</span> Outros serviços locais
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="signup section-space" id="divulgue-seu-trabalho" aria-labelledby="signup-title">
+        <div class="container signup__container">
+          <div class="signup__heading">
+            <p class="section-eyebrow"><span class="section-eyebrow__number">Vamos começar</span></p>
+            <h2 class="section-heading__title signup__title" id="signup-title">Seu espaço na CONEXTUR</h2>
+            <p class="signup__intro">Vamos começar? Preencha os dados abaixo.</p>
+            <p class="signup__required-note"><span aria-hidden="true">*</span> Campos obrigatórios</p>
+          </div>
+
+          <form class="signup-form" id="signup-form" method="post" action="#divulgue-seu-trabalho" novalidate>
+            <p class="signup-form__status" id="signup-status" role="status" aria-live="polite" tabindex="-1" hidden></p>
+
+            <fieldset class="signup-fieldset">
+              <legend class="signup-fieldset__legend"><span>01</span> Seus dados</legend>
+              <div class="signup-fieldset__grid">
+                <div class="form-field form-field--full">
+                  <label class="form-field__label" for="signup-full-name">Nome completo <span aria-hidden="true">*</span></label>
+                  <input
+                    class="form-field__input"
+                    id="signup-full-name"
+                    name="fullName"
+                    type="text"
+                    placeholder="Como você se chama?"
+                    autocomplete="name"
+                    required
+                    aria-describedby="signup-full-name-error"
+                  >
+                  <span class="form-field__error" id="signup-full-name-error" hidden></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-field__label" for="signup-email">E-mail <span aria-hidden="true">*</span></label>
+                  <input
+                    class="form-field__input"
+                    id="signup-email"
+                    name="email"
+                    type="email"
+                    placeholder="voce@exemplo.com"
+                    autocomplete="email"
+                    required
+                    aria-describedby="signup-email-help signup-email-error"
+                  >
+                  <span class="form-field__help" id="signup-email-help">Seu e-mail e sua senha serão usados para acessar o cadastro.</span>
+                  <span class="form-field__error" id="signup-email-error" hidden></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-field__label" for="signup-whatsapp">WhatsApp <span aria-hidden="true">*</span></label>
+                  <input
+                    class="form-field__input"
+                    id="signup-whatsapp"
+                    name="whatsapp"
+                    type="tel"
+                    placeholder="(00) 00000-0000"
+                    autocomplete="tel"
+                    inputmode="tel"
+                    maxlength="15"
+                    required
+                    aria-describedby="signup-whatsapp-error"
+                  >
+                  <span class="form-field__error" id="signup-whatsapp-error" hidden></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-field__label" for="signup-password">Senha <span aria-hidden="true">*</span></label>
+                  <input
+                    class="form-field__input"
+                    id="signup-password"
+                    name="password"
+                    type="password"
+                    placeholder="Crie uma senha com 8 ou mais caracteres"
+                    autocomplete="new-password"
+                    minlength="8"
+                    required
+                    aria-describedby="signup-password-error"
+                  >
+                  <span class="form-field__error" id="signup-password-error" hidden></span>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="signup-fieldset">
+              <legend class="signup-fieldset__legend"><span>02</span> Seu trabalho</legend>
+              <div class="signup-fieldset__grid">
+                <div class="form-field form-field--full">
+                  <label class="form-field__label" for="signup-business-name">Nome para divulgação <span aria-hidden="true">*</span></label>
+                  <input
+                    class="form-field__input"
+                    id="signup-business-name"
+                    name="businessName"
+                    type="text"
+                    placeholder="Nome do seu negócio, projeto ou serviço"
+                    required
+                    aria-describedby="signup-business-name-error"
+                  >
+                  <span class="form-field__error" id="signup-business-name-error" hidden></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-field__label" for="signup-category">Categoria <span aria-hidden="true">*</span></label>
+                  <select
+                    class="form-field__input form-field__select"
+                    id="signup-category"
+                    name="category"
+                    required
+                    aria-describedby="signup-category-error"
+                  >
+                    <option value="">Selecione uma categoria</option>
+                    <option value="Artesanato">Artesanato</option>
+                    <option value="Gastronomia">Gastronomia</option>
+                    <option value="Cultura">Cultura</option>
+                    <option value="Hospedagem">Hospedagem</option>
+                    <option value="Guia de turismo / Roteiros">Guia de turismo / Roteiros</option>
+                    <option value="Outros serviços locais">Outros serviços locais</option>
+                  </select>
+                  <span class="form-field__error" id="signup-category-error" hidden></span>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-field__label" for="signup-municipality">Município <span aria-hidden="true">*</span></label>
+                  <select
+                    class="form-field__input form-field__select"
+                    id="signup-municipality"
+                    name="municipality"
+                    required
+                    aria-describedby="signup-municipality-error"
+                  >
+                    <option value="">Selecione seu município</option>
+                    <option value="Arez">Arez</option>
+                    <option value="Goianinha">Goianinha</option>
+                    <option value="Tibau do Sul (Praia de Pipa)">Tibau do Sul (Praia de Pipa)</option>
+                    <option value="Canguaretama">Canguaretama</option>
+                    <option value="Baía Formosa">Baía Formosa</option>
+                  </select>
+                  <span class="form-field__error" id="signup-municipality-error" hidden></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-field__label" for="signup-description">Conte sobre o seu trabalho <span aria-hidden="true">*</span></label>
+                  <textarea
+                    class="form-field__input form-field__textarea"
+                    id="signup-description"
+                    name="description"
+                    rows="5"
+                    placeholder="O que você faz? O que torna seu trabalho especial?"
+                    required
+                    aria-describedby="signup-description-error"
+                  ></textarea>
+                  <span class="form-field__error" id="signup-description-error" hidden></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label class="form-field__label" for="signup-link">Instagram ou site <span class="form-field__optional">(opcional)</span></label>
+                  <input
+                    class="form-field__input"
+                    id="signup-link"
+                    name="website"
+                    type="text"
+                    placeholder="@seuperfil ou endereço do seu site"
+                    autocomplete="url"
+                  >
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="signup-form__footer">
+              <div class="signup-consent">
+                <input
+                  class="signup-consent__checkbox"
+                  id="signup-terms"
+                  name="termsAccepted"
+                  type="checkbox"
+                  required
+                  aria-describedby="signup-terms-error"
+                >
+                <div>
+                  <label class="signup-consent__label" for="signup-terms">
+                    Li e concordo com os Termos de uso e a Política de privacidade. <span aria-hidden="true">*</span>
+                  </label>
+                  <span class="form-field__error" id="signup-terms-error" hidden></span>
+                </div>
+              </div>
+              <button class="button button--primary signup-form__submit" type="submit" disabled>Criar cadastro</button>
+            </div>
+
+            <p class="signup-login">
+              Já tem um cadastro?
+              <a class="signup-login__link" href="#login-notice" id="signup-login-link">Entrar</a>
+            </p>
+            <p class="signup-login__notice" id="login-notice" role="status" aria-live="polite" hidden>
+              A área de acesso a cadastros existentes será disponibilizada em uma próxima etapa.
+            </p>
+          </form>
+
+          <div class="signup-result" id="signup-result" hidden>
+            <p class="signup-result__title">Pré-cadastro conferido nesta demonstração.</p>
+            <p class="signup-result__copy" id="signup-result-summary"></p>
+            <p class="signup-result__note">Nenhum dado foi enviado ou armazenado, e uma conta real não foi criada.</p>
+          </div>
+          <noscript>
+            <p class="signup-noscript">Ative o JavaScript para validar e testar o formulário nesta demonstração.</p>
+          </noscript>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__main grid grid--3">
+        <section class="site-footer__block" aria-labelledby="footer-contact-title">
+          <h2 class="site-footer__title" id="footer-contact-title">Canais de atendimento</h2>
+          <ul class="site-footer__details">
+            <li><span>E-mail</span><span class="site-footer__pending">A divulgar</span></li>
+            <li><span>WhatsApp</span><span class="site-footer__pending">A divulgar</span></li>
+          </ul>
+        </section>
+
+        <section class="site-footer__block" aria-labelledby="footer-social-title">
+          <h2 class="site-footer__title" id="footer-social-title">Redes sociais</h2>
+          <p class="site-footer__copy">Instagram · Facebook · YouTube</p>
+          <p class="site-footer__pending">Perfis oficiais em breve.</p>
+        </section>
+
+        <nav class="site-footer__block" aria-labelledby="footer-nav-title">
+          <h2 class="site-footer__title" id="footer-nav-title">Links de navegação</h2>
+          <ul class="site-footer__links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="#como-explorar">Explore</a></li>
+            <li><a href="#comunidade">Comunidade</a></li>
+            <li><a href="#para-quem-e">Nossa essência</a></li>
+            <li><a href="#divulgue-seu-trabalho">Divulgue seu trabalho</a></li>
+            <li><a href="#para-quem-e">Sobre nós</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="site-footer__bottom">
+        <div class="container site-footer__signature">
+          <a class="brand brand--footer" href="index.html" aria-label="CONEXTUR — início">
+            <img class="brand__logo" src="assets/logo.png" alt="">
+          </a>
+          <p class="site-footer__copyright">
+            &copy; <span id="copyright-year"></span> CONEXTUR. Todos os direitos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
